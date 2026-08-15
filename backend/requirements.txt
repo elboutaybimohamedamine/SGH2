@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+argon2-cffi
+pymysql
+python-multipart
+alembic
+pytest
+httpx
+openpyxl
